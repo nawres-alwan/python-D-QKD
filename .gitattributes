@@ -1,0 +1,2 @@
+# Keep every file byte-for-byte so that checksums.sha256 verifies after cloning on any OS.
+* -text

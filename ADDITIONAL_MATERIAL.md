@@ -1,7 +1,7 @@
 # Additional material (added after the referee release)
 
 The files listed in `checksums.sha256` are the referee release exactly as originally
-curated and are unchanged. This note and the two folders below were added afterwards;
+curated and are unchanged. This note and the three folders below were added afterwards;
 their SHA-256 sums are in `checksums_additional.sha256`.
 
 All numerical statements concern the declared sequential reference model. Nothing here is a
@@ -24,11 +24,31 @@ pooled statistics", Table S10 and Fig. S9 of the manuscript).
 * Limits: synthetic profiles, equal sector yields, fixed retention threshold, sampled
   boundaries (not continuous maxima). See `matched_statistics_package/README.txt`.
 
+## `psb_schedule/`
+
+Executable reference realization of the public sector schedule (response to the request to
+specify the hyperchaotic map `F`, Hamiltonian, initial conditions, trajectory and phase-to-sector
+quantizer). `psb_schedule.py` fixes `F` (one RK4 step of the 7-dimensional flow, bit-exact),
+the control embedding, the qubit Hamiltonian, the PSB windowed phase (Definition 1) and the
+sector quantizer `Q_M` (Definition 2), and outputs the sector labels and populations.
+
+* `README.md` gives the specification, the commands, the known-answer test
+  (`python psb_schedule.py --selftest`), the realized populations and the window-length
+  sensitivity.
+* Stored record: `reference_schedule_L50000_N2000.json` (first 2000 windows at `L = 50000`):
+  `N_m = 227, 249, 243, 248, 223, 257, 289, 264`; largest deviation from 1/8 is +15.6 %; the labels
+  are serially dependent.
+* This is a declared reference choice. The certified reaches of the manuscript do **not** use it;
+  they assume exactly equal sector populations. No certified reach is claimed for the realized
+  populations, and a block of `N = 10^12` rounds is not generated. The sector error profile is a
+  model input, not computed from this schedule.
+* Reproducible only bit-exactly with this map: the flow is extremely sensitive to initial data.
+
 ## `supplement_state_level_checks/`
 
 Three small, self-contained scripts for state-level and geometric items of the Supplementary
 Information. They are **not** part of the certified finite-key pipeline and contain no
-hyperchaotic or PSB schedule.
+hyperchaotic or PSB schedule (see `psb_schedule/` for that).
 
 * `dqkd_qiskit_verification.py` - Qiskit check of the sector reduction for M = 8 and 32
   preparations (compensated fidelity, mutual unbiasedness, Gram invariance, receiver QBER at

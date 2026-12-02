@@ -1,5 +1,0 @@
-baseline=0.012537
-widened_1e-4=0.012513
-widened_1e-3=0.012301
-cost_1e-4_pct=0.1898
-cost_1e-3_pct=1.8828

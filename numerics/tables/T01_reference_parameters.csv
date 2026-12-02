@@ -1,0 +1,24 @@
+parameter,value,unit,scope
+Fibre attenuation,1/5,dB/km,Reference model
+Detector efficiency,17/20,dimensionless,Effective trusted receiver
+Effective background,1/100000000,per lost round,Total effective background; not a detector calibration
+Alice Z probability,1/2,probability,Primary design
+Bob Z probability,1/2,probability,Primary design
+WCP intensities,3/5;1/10;1/1000,mean photons,Signal;weak decoy;near vacuum
+Intensity probabilities,4/5;1/10;1/10,probability,Fresh independent intensity label
+Photon cutoff,10,photon number,Tail retained with normalized relaxed outcomes
+Secrecy epsilon,1/250000000,probability,4e-9 weighted accepted-branch criterion
+Correctness epsilon,1/250000000,probability,4e-9
+Reference total epsilon,1/125000000,probability,8e-9; ideal authentication
+Honest acceptance failure,1/2000,probability,Independent honest rounds only
+Honest keep-bound failure,1/10000,probability,Completeness only
+Honest error-bound failure,1/10000,probability,Completeness only
+Honest hash-decoder failure,1/10000,probability,Theoretical decoder
+Total honest abort bound,1/1250,probability,8e-4 for positive predeclared length
+Physical error classes,8,classes,Fixed underlying source/channel profile
+Analysis groups,1;2;4;8,groups,Common emitted-round normalization
+Static reference distance,50,km,Effective eta=17/200
+Static nominal errors,.005;.010;.015;.022;.032;.045;.060;.080,probability,Equal class populations
+Dynamic retention rule,unclipped e0_m+kappa_m L <= 0.08,predeclared,Same selection mask for pooled-selected and sector-selected
+Rényi orders,37 fixed rational candidates,count,Chosen before protocol data
+Reference reconciliation,universal hash and exhaustive Hamming-ball decoder,construction,Not a practical LDPC implementation

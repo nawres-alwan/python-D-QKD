@@ -1,0 +1,20 @@
+{
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "harmonic": {
+    "selected": 192,
+    "budgets": 672,
+    "certificates": 366
+  },
+  "refined_static": {
+    "selected": 152,
+    "budgets": 532,
+    "certificates": 90
+  },
+  "chronology": {
+    "selected": 48,
+    "candidate_mappings": 168
+  },
+  "reference_generator_sha256": "4c09daad655933a4c40eb51ce34c691b7fe16d6464cfb9537988ec0180119444"
+}

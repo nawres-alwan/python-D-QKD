@@ -1,0 +1,7 @@
+source,M,last_tested_nonpositive_gain_N,first_tested_positive_gain_N,gain_bits_at_first,scope
+SP,2,500000000,1000000000,19774,Sampled sign crossing of sector-minus-pooled integer key; no continuous threshold
+SP,4,2000000000,5000000000,688863,Sampled sign crossing of sector-minus-pooled integer key; no continuous threshold
+SP,8,2000000000,5000000000,574069,Sampled sign crossing of sector-minus-pooled integer key; no continuous threshold
+WCP,2,20000000000,50000000000,4771967,Sampled sign crossing of sector-minus-pooled integer key; no continuous threshold
+WCP,4,20000000000,50000000000,5916175,Sampled sign crossing of sector-minus-pooled integer key; no continuous threshold
+WCP,8,500000000000,1000000000000,67554718,Sampled sign crossing of sector-minus-pooled integer key; no continuous threshold

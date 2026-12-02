@@ -1,0 +1,103 @@
+{
+  "T01_reference_parameters.csv": {
+    "table_sha256": "5263fc122055b27ce69e5abeb08b98ab918255c3eb2e69b493d10a9663074507",
+    "input_files": [
+      "reference/phase8/results/benchmark_config.json",
+      "reference/phase8/phase6_finite_key.py"
+    ],
+    "exporter": "export_publication_data.py"
+  },
+  "T02_sampled_dynamic_endpoints.csv": {
+    "table_sha256": "08ba22e56425ecf6a209ea7b7c611f43be774c41052b63147a8b08efad3f4099",
+    "input_files": [
+      "reference/phase8/results/exact_budgets.json",
+      "reference/phase8/results/sampled_reaches.csv"
+    ],
+    "exporter": "export_publication_data.py"
+  },
+  "T03_dynamic_selection_conditioning.csv": {
+    "table_sha256": "4dccb64827005a2b01c1760b120e87aac98cc78501d4f33c8e0c68cfc660f62e",
+    "input_files": [
+      "reference/phase8/results/exact_budgets.json",
+      "reference/phase8/results/selection_conditioning.csv"
+    ],
+    "exporter": "export_publication_data.py"
+  },
+  "T04_static_partition_comparison.csv": {
+    "table_sha256": "0f5833577883e5435d5efef76d071416aeb3df9bd8eda4e2752e6c056e198662",
+    "input_files": [
+      "reference/phase8/results/exact_budgets.json",
+      "reference/phase8/results/finite_key_grid.csv"
+    ],
+    "exporter": "export_publication_data.py"
+  },
+  "T05_sampled_finite_size_crossovers.csv": {
+    "table_sha256": "4d95df9beec2d360000156d0a91bcd92909deff23c8ec827b25720cc792bca81",
+    "input_files": [
+      "results/refined_static_budgets.json",
+      "results/refined_static_selected.csv"
+    ],
+    "exporter": "export_publication_data.py"
+  },
+  "T06_matched_comparison.csv": {
+    "table_sha256": "c6f39f816d805b1af9abcac6b1ab147138644b7451b2a777d77406cb9f536d2d",
+    "input_files": [
+      "reference/phase9/results/exact_records.json"
+    ],
+    "exporter": "export_publication_data.py"
+  },
+  "T07_homogeneous_controls.csv": {
+    "table_sha256": "0a603626461b02d67fbadb570dfecdf0d86852063d367fa1819c42012ecbbea4",
+    "input_files": [
+      "reference/phase9/results/exact_records.json"
+    ],
+    "exporter": "export_publication_data.py"
+  },
+  "T08_harmonic_scan.csv": {
+    "table_sha256": "d087eb306f06c275ae1eddf42232052c639082b1d438d0ecfbe783fb11ed37f5",
+    "input_files": [
+      "results/harmonic_budgets.json",
+      "results/harmonic_certificates.json",
+      "results/additional_config.json"
+    ],
+    "exporter": "export_publication_data.py"
+  },
+  "T09_weak_heterogeneity_negative_control.csv": {
+    "table_sha256": "38f0ec01d095200f53cd53d1eabfc025c64fbcb329d7a126ccc62e6003abd8e9",
+    "input_files": [
+      "results/harmonic_budgets.json",
+      "results/additional_config.json"
+    ],
+    "exporter": "export_publication_data.py"
+  },
+  "T10_chronology_controls.csv": {
+    "table_sha256": "afeb478b970be127df6b795fcad55dc8002711741c58e437b8dcdacc17bbd2cc",
+    "input_files": [
+      "results/chronology_definition.json",
+      "results/chronology_candidate_mappings.json",
+      "results/refined_static_budgets.json"
+    ],
+    "exporter": "export_publication_data.py"
+  },
+  "T11_characterized_intensity_sensitivity.csv": {
+    "table_sha256": "bf4fd06bf6ef0cb47f0993030cec40b66afc72566c0f5973fab9a558e9562ede",
+    "input_files": [
+      "reference/phase8/results/exact_budgets.json"
+    ],
+    "exporter": "export_publication_data.py"
+  },
+  "T12_basis_sensitivity.csv": {
+    "table_sha256": "ffc8c18ad0eba3396a72e19637fb603b4420fc7a2f17aac483b60e5ad7ff75c9",
+    "input_files": [
+      "reference/phase8/results/exact_budgets.json"
+    ],
+    "exporter": "export_publication_data.py"
+  },
+  "T13_cutoff_sensitivity.csv": {
+    "table_sha256": "a3af63d7de3cf71ce1020494c573609802bfd7f82e2a4c7c1c00dd52fc8a8a30",
+    "input_files": [
+      "reference/phase8/results/exact_budgets.json"
+    ],
+    "exporter": "export_publication_data.py"
+  }
+}

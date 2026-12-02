@@ -1,0 +1,5 @@
+N,reference_epsilon,target_epsilon,max_total_reduction_exact,max_mean_round_defect_exact,max_mean_round_defect_display,conditions
+100000000,1/125000000,1/100000000,1/1500000000,1/150000000000000000,6.666666667e-18,zero initialization/postprocessing defect and no extra budget for calibration or authentication
+10000000000,1/125000000,1/100000000,1/1500000000,1/15000000000000000000,6.666666667e-20,zero initialization/postprocessing defect and no extra budget for calibration or authentication
+1000000000000,1/125000000,1/100000000,1/1500000000,1/1500000000000000000000,6.666666667e-22,zero initialization/postprocessing defect and no extra budget for calibration or authentication
+100000000000000,1/125000000,1/100000000,1/1500000000,1/150000000000000000000000,6.666666667e-24,zero initialization/postprocessing defect and no extra budget for calibration or authentication

@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "certificates": 90,
+  "budgets": 532,
+  "selected_rows": 152,
+  "alpha_choices_per_budget": 37,
+  "solver_used": false,
+  "scope": "Exact residual, score, acceptance, leakage, penalty, cap/alpha selection and integer-rate verification for the stated reference model."
+}

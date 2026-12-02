@@ -1,0 +1,110 @@
+[
+  {
+    "id": "F01_architecture",
+    "description": "Corrected public-control and trusted receiver schematic; active Bob phase has negative sign.",
+    "sources": [
+      "Analytic protocol in manuscript Sections 2 and 3"
+    ],
+    "pdf_sha256": "a649af7481a260d1081d136d9c8aecf242fee1f5d2c1b402230747875af8f741"
+  },
+  {
+    "id": "F02_dynamic_primary",
+    "description": "Dynamic four-way comparison; zero keys explicitly shown on a categorical bottom baseline.",
+    "sources": [
+      "reference/phase8/results/finite_key_grid.csv",
+      "reference/phase8/results/benchmark_config.json"
+    ],
+    "pdf_sha256": "bf96d26b3924542335c9787de2a075e8c3373d7750a8088e136393ffb5842302"
+  },
+  {
+    "id": "F03_dynamic_alternate",
+    "description": "Dynamic four-way comparison; zero keys explicitly shown on a categorical bottom baseline.",
+    "sources": [
+      "reference/phase8/results/finite_key_grid.csv",
+      "reference/phase8/results/benchmark_config.json"
+    ],
+    "pdf_sha256": "d65c7e3e74154ce2c552e88067c80d1d818417841dba9927c9bfe18f2462fe7b"
+  },
+  {
+    "id": "F04_static_block_size",
+    "description": "Refined block-size scan at 50 km with all eight physical classes retained.",
+    "sources": [
+      "results/refined_static_selected.csv"
+    ],
+    "pdf_sha256": "c6bab90ebcf2744c1edd345b150ad77f4d358422280298f508b1bf87d778890a"
+  },
+  {
+    "id": "F05_matched_comparison",
+    "description": "Computed rates and restricted pooled formula ceilings under matched inputs; not capacity bounds.",
+    "sources": [
+      "tables/T06_matched_comparison.csv"
+    ],
+    "pdf_sha256": "1d92ea066dfe300a7be734d530423a0e20cbca95424a76adc4999f0c9a0b4ead"
+  },
+  {
+    "id": "F06_harmonic_scan",
+    "description": "Net finite-key gain includes all costs; amplitude is a synthetic model parameter.",
+    "sources": [
+      "results/harmonic_selected.csv",
+      "results/additional_config.json"
+    ],
+    "pdf_sha256": "907fe00dddc57c2cce79e67e97d5a7c158d6892e3b8b1f27a74460d5d3189ae1"
+  },
+  {
+    "id": "F07_intensity_robustness",
+    "description": "Certified-key sensitivity under the conditional-Poisson characterized intensity model.",
+    "sources": [
+      "tables/T11_characterized_intensity_sensitivity.csv"
+    ],
+    "pdf_sha256": "773107d31d156a729d6518c1a27aeaf6d1e390dd0f67a64609b79df54d2fa3fc"
+  },
+  {
+    "id": "F08_chronology_controls",
+    "description": "Synthetic 64-block controls; physical class order and label alignment only, not measured satellite data.",
+    "sources": [
+      "tables/T10_chronology_controls.csv",
+      "results/chronology_definition.json"
+    ],
+    "pdf_sha256": "04f7e521a0c71db99472df1dc7c1e4d8bb48334edc03978e9730cf823b39915d"
+  },
+  {
+    "id": "F09_weak_negative_control",
+    "description": "Weak heterogeneity A=0.005; negative finite-key gain at 1e10 rounds for both source models.",
+    "sources": [
+      "tables/T09_weak_heterogeneity_negative_control.csv"
+    ],
+    "pdf_sha256": "bcdca7e8e14b71546dbc0bb6cd02223bc223c17553555150e4bb65231092129b"
+  },
+  {
+    "id": "F10_receiver_qber",
+    "description": "Receiver QBER diagnostic with one-bin phase slips; not a phase-error security estimate.",
+    "sources": [
+      "Analytic receiver: V=0.97; e=(1-V cos Delta)/2"
+    ],
+    "pdf_sha256": "2cd24e69c7c069e3c488f2964e187495f961f382b198d6812e07d89944ef5d1a"
+  },
+  {
+    "id": "F11_dynamic_profiles",
+    "description": "Eight stipulated error profiles; mask uses the unclipped error at each link distance.",
+    "sources": [
+      "reference/phase8/results/benchmark_config.json"
+    ],
+    "pdf_sha256": "982a7eb1e2848707eee0bc8347952af9292425951dd1e03d1eeb23b5025b5eb2"
+  },
+  {
+    "id": "F12_equatorial_geometry",
+    "description": "Fubini\u2013Study identity on principal residual phases, V=.97; explanatory geometry only.",
+    "sources": [
+      "Analytic single-photon overlap and declared interferometric receiver"
+    ],
+    "pdf_sha256": "9a0396a5840f40f03a0ce15398122d286d03cb9a0adc3434871645dfc2cde1ab"
+  },
+  {
+    "id": "F13_jensen_gap",
+    "description": "Exact entropy-concavity gain and lower bound; excludes finite-size and disclosure costs.",
+    "sources": [
+      "Analytic h2 identity; e_m=.015+A(1-c_m)/4; c_m from results/additional_config.json; uniform event weights"
+    ],
+    "pdf_sha256": "7da21e3b3368f06e3d2ebb2b9908db1618d8f3cda9af28664d160e4bbc5a9919"
+  }
+]

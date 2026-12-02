@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "schedule_policy_definitions": 8,
+  "candidate_mappings": 168,
+  "selected_rows": 48,
+  "solver_used": false,
+  "scope": "Synthetic contiguous-block public-label comparison; coefficient-level equivalence to independently certified pooled/static8 models. No measured PSB chronology."
+}

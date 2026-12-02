@@ -1,0 +1,3 @@
+Source: DQKD_Key_Results_10_Pages.pdf, embedded table_07_validation.csv (8 selected rows, unmodified field values); full embedded CSV SHA256 dbea403f584d791460833d17f62f9e99f576e7cd387df773fff8a1c417637f88
+PDF SHA256 29002af0303795e1c5c5b0ddc3c26f7c8f9057055a1810300313cb6c9b0f203a
+Original report is not an executable code archive. Dynamic coefficients are extracted from report records, not fitted. table_01_reproduction.csv is the full archived result table; no historical solver reexecution is claimed.

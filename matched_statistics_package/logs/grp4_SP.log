@@ -1,0 +1,5 @@
+REACH grp4 SP A 39
+REACH grp4 SP B 152
+REACH grp4 SP C 45
+REACH grp4 SP D 152
+counters {'verified_certificates': 0, 'solver_fallbacks': 0, 'key_budget_checks': 192, 'plob_checks': 188}

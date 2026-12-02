@@ -1,0 +1,5 @@
+REACH grp2 SP A 39
+REACH grp2 SP B 142
+REACH grp2 SP C 42
+REACH grp2 SP D 142
+counters {'verified_certificates': 0, 'solver_fallbacks': 0, 'key_budget_checks': 192, 'plob_checks': 188}

@@ -1,0 +1,5 @@
+REACH s075 SP A 39
+REACH s075 SP B 129
+REACH s075 SP C 44
+REACH s075 SP D 129
+counters {'verified_certificates': 0, 'solver_fallbacks': 0, 'key_budget_checks': 192, 'plob_checks': 188}

@@ -1,0 +1,5 @@
+REACH s000 SP A 39
+REACH s000 SP B 26
+REACH s000 SP C 39
+REACH s000 SP D 26
+counters {'verified_certificates': 0, 'solver_fallbacks': 0, 'key_budget_checks': 156, 'plob_checks': 152}

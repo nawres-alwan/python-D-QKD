@@ -1,0 +1,5 @@
+REACH s050 WCP A 20
+REACH s050 WCP B 32
+REACH s050 WCP C 21
+REACH s050 WCP D 32
+counters {'verified_certificates': 2190, 'solver_fallbacks': 0, 'key_budget_checks': 936, 'plob_checks': 912}

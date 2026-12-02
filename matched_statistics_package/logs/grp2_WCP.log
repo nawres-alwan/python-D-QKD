@@ -1,0 +1,5 @@
+REACH grp2 WCP A 20
+REACH grp2 WCP B 76
+REACH grp2 WCP C 21
+REACH grp2 WCP D 76
+counters {'verified_certificates': 702, 'solver_fallbacks': 0, 'key_budget_checks': 936, 'plob_checks': 912}

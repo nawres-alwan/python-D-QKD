@@ -1,0 +1,22 @@
+gain error 5% (unwrapped)    L=  0 SP  retained=8  identical  148749644650/148749644650/149015960969/149015960969
+gain error 5% (unwrapped)    L= 20 SP  retained=8  identical  59185306294/59185306294/59289697108/59289697108
+gain error 5% (unwrapped)    L= 60 SP  retained=8  identical  9334118821/9334118821/9348382466/9348382466
+gain error 5% (unwrapped)    L=100 SP  retained=8  identical  1433295361/1433295361/1433274813/1433274813
+gain error 5% (unwrapped)    L= 10 WCP retained=8  identical  19737061104/19737061104/19804007568/19804007568
+gain error 20% (unwrapped)   L=  0 SP  retained=4  identical  0/59037248962/9384838181/59939081670
+gain error 20% (unwrapped)   L= 20 SP  retained=4  identical  0/23473276549/3704634116/23828497468
+gain error 20% (unwrapped)   L= 60 SP  retained=4  identical  0/3678504878/543054011/3729483595
+gain error 20% (unwrapped)   L=100 SP  retained=4  identical  0/541312864/41987396/544072441
+gain error 20% (unwrapped)   L= 10 WCP retained=4  identical  0/6312974988/0/6554964621
+hand-made spread             L=  0 SP  retained=5  identical  51057478386/73358148521/58518169466/74657111389
+hand-made spread             L= 20 SP  retained=5  identical  20300724427/29174588510/23262264401/29685958474
+hand-made spread             L= 60 SP  retained=5  identical  3181625587/4582182454/3638953849/4655180973
+hand-made spread             L=100 SP  retained=5  identical  468447298/684602757/528884751/688124084
+hand-made spread             L= 10 WCP retained=5  identical  0/7923196996/472938476/8270625498
+sector-independent           L=  0 SP  retained=8  identical  164688061761/164688061761/164688061761/164688061761
+sector-independent           L= 20 SP  retained=8  identical  65528200487/65528200487/65528200487/65528200487
+sector-independent           L= 60 SP  retained=8  identical  10336182561/10336182561/10336182561/10336182561
+sector-independent           L=100 SP  retained=8  identical  1588919324/1588919324/1588919324/1588919324
+sector-independent           L= 10 WCP retained=8  identical  23250128981/23250128981/23250128981/23250128981
+
+result: all compared key lengths identical

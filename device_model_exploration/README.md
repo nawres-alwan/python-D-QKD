@@ -20,6 +20,7 @@ sequential reference model (single-photon or decoy-state source, `N = 10^12` unl
 | `run_extra.py` | decoy-state source and block-length dependence for the same scenarios |
 | `run_timing.py R [SP\|WCP]` | timing model at `R` ps per km of RMS delay drift; writes `output/timing_rR_SRC.json` |
 | `show_timing.py R [SP\|WCP]` | prints the stored timing results at selected distances |
+| `make_tables_figures.py` | CSV tables and two figures from the stored timing results and the gain-error scan |
 | `check_equal_weights.py` | consistency check of the weighted engine against the unmodified engine (below) |
 | `engine/phase8_benchmark_weighted.py` | the Phase 8 benchmark module with sector weights |
 
@@ -50,10 +51,33 @@ python run_thr2.py
 python run_extra.py
 python run_timing.py 2 SP      # R = 2 ps per km; SP = single-photon source, WCP = decoy-state source
 python show_timing.py 2 SP
+python make_tables_figures.py  # needs matplotlib and the timing results in output/
 ```
+
+The stored results were produced with `run_timing.py R SP` for `R = 0.5, 1, 2, 4, 8` and
+`run_timing.py R WCP` for `R = 2, 8` (about 15 s per single-photon case, about 45 s per decoy-state case).
 
 `timing.py`, `run_scan.py` and `run_extra.py` read the stored schedule `../psb_schedule/reference_schedule_L50000_N2000.json`
 (first 2000 windows: transition counts and populations of the reference schedule).
+
+## Stored outputs (`output/`)
+
+Everything below was produced by the scripts of this folder; the integer key lengths are exact.
+
+| file | content |
+|---|---|
+| `output/scan_out.txt`, `thresholds_run_thr.txt`, `thresholds_run_thr2.txt`, `extra_out.txt`, `check_equal_weights.txt` | printed output of `run_scan.py`, `run_thr.py`, `run_thr2.py`, `run_extra.py`, `check_equal_weights.py` |
+| `output/timing_rR_SRC.json` | keys at `L = 0, 10, ..., 200` km and reaches for the four timing cases (sector or step-class label; reference-schedule or independent uniform label statistics) |
+| `output/tables/timing_reach.csv`, `timing_keys.csv` | the same timing results as tables (`timing_keys.csv` has one row per case and distance) |
+| `output/tables/gain_error_scan.csv` | sector error profile, retained sectors and keys at 20 km versus the assumed gain error; `rel_gain_C_over_A` is a fraction, empty where analysis A has no key |
+| `output/tables/combined_scenarios.csv` | four assumed scenarios (error per sector in percent, keys at 20 km, reaches); `rel_gain_C_over_A_20km` is a fraction |
+| `output/figures/fig_timing_keys.{png,pdf}` | key length versus distance for analyses A, C, D at 2 and 8 ps/km, sector label and step-class label (analysis B is in the tables) |
+| `output/figures/fig_gain_error_scan.{png,pdf}` | key gain of C over A at 20 km and number of retained sectors versus the assumed gain error |
+
+Analyses: A pooled over all sectors, B pooled over the selected sectors, C sector-conditioned over
+all sectors, D sector-conditioned over the selected sectors (retention rule `e_m <= 0.08`).
+The figure files were made with matplotlib 3.10.8; their bytes (PDF creation date, fonts) can
+differ on another installation, the tables do not.
 
 ## Limits
 

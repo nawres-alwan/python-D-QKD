@@ -7,4 +7,3 @@ verification_logs/
 .venv/
 venv/
 manuscript/figures/*.svg
-device_model_exploration/output/

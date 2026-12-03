@@ -1,0 +1,589 @@
+drift_ps_per_km,source,label_type,label_statistics,distance_km,key_A,key_B,key_C,key_D
+0.5,SP,sector label,reference schedule,0,164688061761,164688061761,164688061761,164688061761
+0.5,SP,sector label,reference schedule,10,103889499380,103889499380,103889499380,103889499380
+0.5,SP,sector label,reference schedule,20,65528200487,65528200487,65528200487,65528200487
+0.5,SP,sector label,reference schedule,30,41323858113,41323858113,41323858113,41323858113
+0.5,SP,sector label,reference schedule,40,26051951963,26051951963,26051951963,26051951963
+0.5,SP,sector label,reference schedule,50,16416032885,16416032885,16416032885,16416032885
+0.5,SP,sector label,reference schedule,60,10336182561,10336182561,10336182561,10336182561
+0.5,SP,sector label,reference schedule,70,6500061992,6500061992,6500061992,6500061992
+0.5,SP,sector label,reference schedule,80,4079642086,4079642086,4079642086,4079642086
+0.5,SP,sector label,reference schedule,90,2552471397,2552471397,2552471390,2552471390
+0.5,SP,sector label,reference schedule,100,1588901373,1588901373,1588901324,1588901324
+0.5,SP,sector label,reference schedule,110,980932244,980932244,980931990,980931990
+0.5,SP,sector label,reference schedule,120,597328001,597328001,597327030,597327030
+0.5,SP,sector label,reference schedule,130,355305137,355305137,355302230,355302230
+0.5,SP,sector label,reference schedule,140,202666136,202666136,202658940,202658940
+0.5,SP,sector label,reference schedule,150,106512560,106512560,106497261,106497261
+0.5,SP,sector label,reference schedule,160,46109873,46109873,46081125,46081125
+0.5,SP,sector label,reference schedule,170,8379416,8379416,8330636,8330636
+0.5,SP,sector label,reference schedule,180,0,0,0,0
+0.5,SP,sector label,reference schedule,190,0,0,0,0
+0.5,SP,sector label,reference schedule,200,0,0,0,0
+0.5,SP,sector label,independent uniform labels,0,164688061761,164688061761,164688061761,164688061761
+0.5,SP,sector label,independent uniform labels,10,103889499380,103889499380,103889499380,103889499380
+0.5,SP,sector label,independent uniform labels,20,65528200487,65528200487,65528200487,65528200487
+0.5,SP,sector label,independent uniform labels,30,41323858113,41323858113,41323858113,41323858113
+0.5,SP,sector label,independent uniform labels,40,26051951963,26051951963,26051951963,26051951963
+0.5,SP,sector label,independent uniform labels,50,16416032885,16416032885,16416032885,16416032885
+0.5,SP,sector label,independent uniform labels,60,10336182561,10336182561,10336182561,10336182561
+0.5,SP,sector label,independent uniform labels,70,6500061990,6500061990,6500061990,6500061990
+0.5,SP,sector label,independent uniform labels,80,4079642027,4079642027,4079642027,4079642027
+0.5,SP,sector label,independent uniform labels,90,2552470900,2552470900,2552470900,2552470900
+0.5,SP,sector label,independent uniform labels,100,1588898955,1588898955,1588898955,1588898955
+0.5,SP,sector label,independent uniform labels,110,980924463,980924463,980924463,980924463
+0.5,SP,sector label,independent uniform labels,120,597309900,597309900,597309900,597309900
+0.5,SP,sector label,independent uniform labels,130,355272605,355272605,355272605,355272605
+0.5,SP,sector label,independent uniform labels,140,202618979,202618979,202618979,202618979
+0.5,SP,sector label,independent uniform labels,150,106456279,106456279,106456279,106456279
+0.5,SP,sector label,independent uniform labels,160,46055162,46055162,46055162,46055162
+0.5,SP,sector label,independent uniform labels,170,8339889,8339889,8339889,8339889
+0.5,SP,sector label,independent uniform labels,180,0,0,0,0
+0.5,SP,sector label,independent uniform labels,190,0,0,0,0
+0.5,SP,sector label,independent uniform labels,200,0,0,0,0
+0.5,SP,step-class label,reference schedule,0,164688061761,164688061761,164688061761,164688061761
+0.5,SP,step-class label,reference schedule,10,103889499380,103889499380,103889499380,103889499380
+0.5,SP,step-class label,reference schedule,20,65528200487,65528200487,65528200487,65528200487
+0.5,SP,step-class label,reference schedule,30,41323858113,41323858113,41323858113,41323858113
+0.5,SP,step-class label,reference schedule,40,26051951963,26051951963,26051951963,26051951963
+0.5,SP,step-class label,reference schedule,50,16416032885,16416032885,16416032885,16416032885
+0.5,SP,step-class label,reference schedule,60,10336182561,10336182561,10336182561,10336182561
+0.5,SP,step-class label,reference schedule,70,6500061992,6500061992,6500061991,6500061991
+0.5,SP,step-class label,reference schedule,80,4079642086,4079642086,4079642083,4079642083
+0.5,SP,step-class label,reference schedule,90,2552471397,2552471397,2552471350,2552471350
+0.5,SP,step-class label,reference schedule,100,1588901373,1588901373,1588901006,1588901006
+0.5,SP,step-class label,reference schedule,110,980932245,980932245,980930325,980930325
+0.5,SP,step-class label,reference schedule,120,597328002,597328002,597320674,597320674
+0.5,SP,step-class label,reference schedule,130,355305139,355305139,355283195,355283195
+0.5,SP,step-class label,reference schedule,140,202666145,202666145,202611776,202611776
+0.5,SP,step-class label,reference schedule,150,106512568,106512568,106396632,106396632
+0.5,SP,step-class label,reference schedule,160,46109880,46109880,45890735,45890735
+0.5,SP,step-class label,reference schedule,170,8379420,8379420,8003952,8003952
+0.5,SP,step-class label,reference schedule,180,0,0,0,0
+0.5,SP,step-class label,reference schedule,190,0,0,0,0
+0.5,SP,step-class label,reference schedule,200,0,0,0,0
+0.5,SP,step-class label,independent uniform labels,0,164688061761,164688061761,164688061761,164688061761
+0.5,SP,step-class label,independent uniform labels,10,103889499380,103889499380,103889499380,103889499380
+0.5,SP,step-class label,independent uniform labels,20,65528200487,65528200487,65528200487,65528200487
+0.5,SP,step-class label,independent uniform labels,30,41323858113,41323858113,41323858113,41323858113
+0.5,SP,step-class label,independent uniform labels,40,26051951963,26051951963,26051951963,26051951963
+0.5,SP,step-class label,independent uniform labels,50,16416032885,16416032885,16416032885,16416032885
+0.5,SP,step-class label,independent uniform labels,60,10336182561,10336182561,10336182561,10336182561
+0.5,SP,step-class label,independent uniform labels,70,6500061990,6500061990,6500061990,6500061990
+0.5,SP,step-class label,independent uniform labels,80,4079642027,4079642027,4079642024,4079642024
+0.5,SP,step-class label,independent uniform labels,90,2552470900,2552470900,2552470848,2552470848
+0.5,SP,step-class label,independent uniform labels,100,1588898955,1588898955,1588898538,1588898538
+0.5,SP,step-class label,independent uniform labels,110,980924463,980924463,980922286,980922286
+0.5,SP,step-class label,independent uniform labels,120,597309900,597309900,597301602,597301602
+0.5,SP,step-class label,independent uniform labels,130,355272605,355272605,355247782,355247782
+0.5,SP,step-class label,independent uniform labels,140,202618979,202618979,202557553,202557553
+0.5,SP,step-class label,independent uniform labels,150,106456279,106456279,106325481,106325481
+0.5,SP,step-class label,independent uniform labels,160,46055162,46055162,45808354,45808354
+0.5,SP,step-class label,independent uniform labels,170,8339889,8339889,7917941,7917941
+0.5,SP,step-class label,independent uniform labels,180,0,0,0,0
+0.5,SP,step-class label,independent uniform labels,190,0,0,0,0
+0.5,SP,step-class label,independent uniform labels,200,0,0,0,0
+1.0,SP,sector label,reference schedule,0,164688061761,164688061761,164688061761,164688061761
+1.0,SP,sector label,reference schedule,10,103889499380,103889499380,103889499380,103889499380
+1.0,SP,sector label,reference schedule,20,65528200487,65528200487,65528200487,65528200487
+1.0,SP,sector label,reference schedule,30,41323858112,41323858112,41323858112,41323858112
+1.0,SP,sector label,reference schedule,40,26051949279,26051949279,26051949278,26051949278
+1.0,SP,sector label,reference schedule,50,16415848763,16415848763,16415848714,16415848714
+1.0,SP,sector label,reference schedule,60,10333866560,10333866560,10333865589,10333865589
+1.0,SP,sector label,reference schedule,70,6489198236,6489198236,6489191057,6489191057
+1.0,SP,sector label,reference schedule,80,4051820271,4051820271,4051791702,4051791702
+1.0,SP,sector label,reference schedule,90,2504222417,2504222417,2504147265,2504147265
+1.0,SP,sector label,reference schedule,100,1524585936,1524585936,1524438061,1524438061
+1.0,SP,sector label,reference schedule,110,909701595,909701595,909464951,909464951
+1.0,SP,sector label,reference schedule,120,528470340,528470340,528142851,528142851
+1.0,SP,sector label,reference schedule,130,295366359,295366359,294956321,294956321
+1.0,SP,sector label,reference schedule,140,154817535,154817535,154337921,154337921
+1.0,SP,sector label,reference schedule,150,71224339,71224339,70688652,70688652
+1.0,SP,sector label,reference schedule,160,22188707,22188707,21608959,21608959
+1.0,SP,sector label,reference schedule,170,0,0,0,0
+1.0,SP,sector label,reference schedule,180,0,0,0,0
+1.0,SP,sector label,reference schedule,190,0,0,0,0
+1.0,SP,sector label,reference schedule,200,0,0,0,0
+1.0,SP,sector label,independent uniform labels,0,164688061761,164688061761,164688061761,164688061761
+1.0,SP,sector label,independent uniform labels,10,103889499380,103889499380,103889499380,103889499380
+1.0,SP,sector label,independent uniform labels,20,65528200487,65528200487,65528200487,65528200487
+1.0,SP,sector label,independent uniform labels,30,41323858112,41323858112,41323858112,41323858112
+1.0,SP,sector label,independent uniform labels,40,26051948916,26051948916,26051948916,26051948916
+1.0,SP,sector label,independent uniform labels,50,16415823951,16415823951,16415823951,16415823951
+1.0,SP,sector label,independent uniform labels,60,10333559935,10333559935,10333559935,10333559935
+1.0,SP,sector label,independent uniform labels,70,6487786275,6487786275,6487786275,6487786275
+1.0,SP,sector label,independent uniform labels,80,4048271630,4048271630,4048271630,4048271630
+1.0,SP,sector label,independent uniform labels,90,2498189777,2498189777,2498189777,2498189777
+1.0,SP,sector label,independent uniform labels,100,1516714816,1516714816,1516714816,1516714816
+1.0,SP,sector label,independent uniform labels,110,901172200,901172200,901172200,901172200
+1.0,SP,sector label,independent uniform labels,120,520387588,520387588,520387588,520387588
+1.0,SP,sector label,independent uniform labels,130,288435299,288435299,288435299,288435299
+1.0,SP,sector label,independent uniform labels,140,149320062,149320062,149320062,149320062
+1.0,SP,sector label,independent uniform labels,150,67140641,67140641,67140641,67140641
+1.0,SP,sector label,independent uniform labels,160,19336990,19336990,19336990,19336990
+1.0,SP,sector label,independent uniform labels,170,0,0,0,0
+1.0,SP,sector label,independent uniform labels,180,0,0,0,0
+1.0,SP,sector label,independent uniform labels,190,0,0,0,0
+1.0,SP,sector label,independent uniform labels,200,0,0,0,0
+1.0,SP,step-class label,reference schedule,0,164688061761,164688061761,164688061761,164688061761
+1.0,SP,step-class label,reference schedule,10,103889499380,103889499380,103889499380,103889499380
+1.0,SP,step-class label,reference schedule,20,65528200487,65528200487,65528200487,65528200487
+1.0,SP,step-class label,reference schedule,30,41323858112,41323858112,41323858112,41323858112
+1.0,SP,step-class label,reference schedule,40,26051949279,26051949279,26051949275,26051949275
+1.0,SP,step-class label,reference schedule,50,16415848764,16415848764,16415848397,16415848397
+1.0,SP,step-class label,reference schedule,60,10333866598,10333866598,10333859389,10333859389
+1.0,SP,step-class label,reference schedule,70,6489198424,6489198424,6489148072,6489148072
+1.0,SP,step-class label,reference schedule,80,4051820732,4051820732,4051641439,4051641439
+1.0,SP,step-class label,reference schedule,90,2504223187,2504223187,2503808467,2503808467
+1.0,SP,step-class label,reference schedule,100,1524586932,1524586932,1523831239,1523831239
+1.0,SP,step-class label,reference schedule,110,909702666,909702666,908466357,908466357
+1.0,SP,step-class label,reference schedule,120,528471343,528471343,526565136,526565136
+1.0,SP,step-class label,reference schedule,130,295367214,295367214,292597832,292597832
+1.0,SP,step-class label,reference schedule,140,154818211,154818211,151045954,151045954
+1.0,SP,step-class label,reference schedule,150,71224837,71224837,66389578,66389578
+1.0,SP,step-class label,reference schedule,160,22189055,22189055,16303566,16303566
+1.0,SP,step-class label,reference schedule,170,0,0,0,0
+1.0,SP,step-class label,reference schedule,180,0,0,0,0
+1.0,SP,step-class label,reference schedule,190,0,0,0,0
+1.0,SP,step-class label,reference schedule,200,0,0,0,0
+1.0,SP,step-class label,independent uniform labels,0,164688061761,164688061761,164688061761,164688061761
+1.0,SP,step-class label,independent uniform labels,10,103889499380,103889499380,103889499380,103889499380
+1.0,SP,step-class label,independent uniform labels,20,65528200487,65528200487,65528200487,65528200487
+1.0,SP,step-class label,independent uniform labels,30,41323858112,41323858112,41323858112,41323858112
+1.0,SP,step-class label,independent uniform labels,40,26051948916,26051948916,26051948912,26051948912
+1.0,SP,step-class label,independent uniform labels,50,16415823951,16415823951,16415823535,16415823535
+1.0,SP,step-class label,independent uniform labels,60,10333559935,10333559935,10333551761,10333551761
+1.0,SP,step-class label,independent uniform labels,70,6487786275,6487786275,6487729023,6487729023
+1.0,SP,step-class label,independent uniform labels,80,4048271630,4048271630,4048065883,4048065883
+1.0,SP,step-class label,independent uniform labels,90,2498189777,2498189777,2497707017,2497707017
+1.0,SP,step-class label,independent uniform labels,100,1516714816,1516714816,1515825031,1515825031
+1.0,SP,step-class label,independent uniform labels,110,901172200,901172200,899717630,899717630
+1.0,SP,step-class label,independent uniform labels,120,520387588,520387588,518174148,518174148
+1.0,SP,step-class label,independent uniform labels,130,288435299,288435299,285278447,285278447
+1.0,SP,step-class label,independent uniform labels,140,149320062,149320062,145096715,145096715
+1.0,SP,step-class label,independent uniform labels,150,67140641,67140641,61808715,61808715
+1.0,SP,step-class label,independent uniform labels,160,19336990,19336990,12924691,12924691
+1.0,SP,step-class label,independent uniform labels,170,0,0,0,0
+1.0,SP,step-class label,independent uniform labels,180,0,0,0,0
+1.0,SP,step-class label,independent uniform labels,190,0,0,0,0
+1.0,SP,step-class label,independent uniform labels,200,0,0,0,0
+2.0,SP,sector label,reference schedule,0,164688061761,164688061761,164688061761,164688061761
+2.0,SP,sector label,reference schedule,10,103889499380,103889499380,103889499380,103889499380
+2.0,SP,sector label,reference schedule,20,65528193744,65528193744,65528193743,65528193743
+2.0,SP,sector label,reference schedule,30,41314607287,41314607287,41314606318,41314606318
+2.0,SP,sector label,reference schedule,40,25874769938,25874769938,25874742342,25874742342
+2.0,SP,sector label,reference schedule,50,15757313261,15757313261,15757186144,15757186144
+2.0,SP,sector label,reference schedule,60,9179678207,9179678207,9179439988,9179439988
+2.0,SP,sector label,reference schedule,70,5120901401,5120901401,5120593887,5120593887
+2.0,SP,sector label,reference schedule,80,2754187644,2754187644,2753827396,2753827396
+2.0,SP,sector label,reference schedule,90,1432561409,1432561409,1432144417,1432144417
+2.0,SP,sector label,reference schedule,100,717112566,717112566,716635104,716635104
+2.0,SP,sector label,reference schedule,110,339019298,339019298,338484244,338484244
+2.0,SP,sector label,reference schedule,120,143517139,105042365,142932302,104515799
+2.0,SP,sector label,reference schedule,130,44801329,0,44176406,0
+2.0,SP,sector label,reference schedule,140,0,0,0,0
+2.0,SP,sector label,reference schedule,150,0,0,0,0
+2.0,SP,sector label,reference schedule,160,0,0,0,0
+2.0,SP,sector label,reference schedule,170,0,0,0,0
+2.0,SP,sector label,reference schedule,180,0,0,0,0
+2.0,SP,sector label,reference schedule,190,0,0,0,0
+2.0,SP,sector label,reference schedule,200,0,0,0,0
+2.0,SP,sector label,independent uniform labels,0,164688061761,164688061761,164688061761,164688061761
+2.0,SP,sector label,independent uniform labels,10,103889499380,103889499380,103889499380,103889499380
+2.0,SP,sector label,independent uniform labels,20,65528192824,65528192824,65528192824,65528192824
+2.0,SP,sector label,independent uniform labels,30,41313382532,41313382532,41313382532,41313382532
+2.0,SP,sector label,independent uniform labels,40,25852173708,25852173708,25852173708,25852173708
+2.0,SP,sector label,independent uniform labels,50,15676855346,15676855346,15676855346,15676855346
+2.0,SP,sector label,independent uniform labels,60,9045444173,9045444173,9045444173,9045444173
+2.0,SP,sector label,independent uniform labels,70,4968819446,4968819446,4968819446,4968819446
+2.0,SP,sector label,independent uniform labels,80,2614581458,2614581458,2614581458,2614581458
+2.0,SP,sector label,independent uniform labels,90,1319133447,1319133447,1319133447,1319133447
+2.0,SP,sector label,independent uniform labels,100,631657265,631657265,631657265,631657265
+2.0,SP,sector label,independent uniform labels,110,277756344,277756344,277756344,277756344
+2.0,SP,sector label,independent uniform labels,120,101096048,0,101096048,0
+2.0,SP,sector label,independent uniform labels,130,16184043,0,16184043,0
+2.0,SP,sector label,independent uniform labels,140,0,0,0,0
+2.0,SP,sector label,independent uniform labels,150,0,0,0,0
+2.0,SP,sector label,independent uniform labels,160,0,0,0,0
+2.0,SP,sector label,independent uniform labels,170,0,0,0,0
+2.0,SP,sector label,independent uniform labels,180,0,0,0,0
+2.0,SP,sector label,independent uniform labels,190,0,0,0,0
+2.0,SP,sector label,independent uniform labels,200,0,0,0,0
+2.0,SP,step-class label,reference schedule,0,164688061761,164688061761,164688061761,164688061761
+2.0,SP,step-class label,reference schedule,10,103889499380,103889499380,103889499380,103889499380
+2.0,SP,step-class label,reference schedule,20,65528193744,65528193744,65528193740,65528193740
+2.0,SP,step-class label,reference schedule,30,41314607448,41314607448,41314600617,41314600617
+2.0,SP,step-class label,reference schedule,40,25874772860,25874772860,25874810618,25874810618
+2.0,SP,step-class label,reference schedule,50,15757323419,15757323419,15760798266,15760798266
+2.0,SP,step-class label,reference schedule,60,9179694865,9179694865,9194962052,9194962052
+2.0,SP,step-class label,reference schedule,70,5120920064,5120920064,5149382910,5149382910
+2.0,SP,step-class label,reference schedule,80,2754204641,2754204641,2789014316,2789014316
+2.0,SP,step-class label,reference schedule,90,1432575140,1424576676,1466048940,1447792670
+2.0,SP,step-class label,reference schedule,100,717122873,739299561,744503128,743326764
+2.0,SP,step-class label,reference schedule,110,339026663,409186023,358548055,410728829
+2.0,SP,step-class label,reference schedule,120,143522227,188655859,155328968,185329207
+2.0,SP,step-class label,reference schedule,130,44804756,96471498,49946220,92499573
+2.0,SP,step-class label,reference schedule,140,0,40268810,0,35729416
+2.0,SP,step-class label,reference schedule,150,0,6072611,0,1047394
+2.0,SP,step-class label,reference schedule,160,0,0,0,0
+2.0,SP,step-class label,reference schedule,170,0,0,0,0
+2.0,SP,step-class label,reference schedule,180,0,0,0,0
+2.0,SP,step-class label,reference schedule,190,0,0,0,0
+2.0,SP,step-class label,reference schedule,200,0,0,0,0
+2.0,SP,step-class label,independent uniform labels,0,164688061761,164688061761,164688061761,164688061761
+2.0,SP,step-class label,independent uniform labels,10,103889499380,103889499380,103889499380,103889499380
+2.0,SP,step-class label,independent uniform labels,20,65528192824,65528192824,65528192820,65528192820
+2.0,SP,step-class label,independent uniform labels,30,41313382532,41313382532,41313374755,41313374755
+2.0,SP,step-class label,independent uniform labels,40,25852173708,25852173708,25852191595,25852191595
+2.0,SP,step-class label,independent uniform labels,50,15676855346,15676855346,15680237371,15680237371
+2.0,SP,step-class label,independent uniform labels,60,9045444173,9045444173,9060218978,9060218978
+2.0,SP,step-class label,independent uniform labels,70,4968819446,4968819446,4995965334,4995965334
+2.0,SP,step-class label,independent uniform labels,80,2614581458,2614581458,2647313989,2647313989
+2.0,SP,step-class label,independent uniform labels,90,1319133447,1304777608,1350162575,1325397497
+2.0,SP,step-class label,independent uniform labels,100,631657265,649996810,656598408,652553874
+2.0,SP,step-class label,independent uniform labels,110,277756344,352704363,295065815,352879114
+2.0,SP,step-class label,independent uniform labels,120,101096048,149163690,111001856,145362467
+2.0,SP,step-class label,independent uniform labels,130,16184043,72109349,19733919,67690974
+2.0,SP,step-class label,independent uniform labels,140,0,25315615,0,20356559
+2.0,SP,step-class label,independent uniform labels,150,0,0,0,0
+2.0,SP,step-class label,independent uniform labels,160,0,0,0,0
+2.0,SP,step-class label,independent uniform labels,170,0,0,0,0
+2.0,SP,step-class label,independent uniform labels,180,0,0,0,0
+2.0,SP,step-class label,independent uniform labels,190,0,0,0,0
+2.0,SP,step-class label,independent uniform labels,200,0,0,0,0
+4.0,SP,sector label,reference schedule,0,164688061761,164688061761,164688061761,164688061761
+4.0,SP,sector label,reference schedule,10,103889488695,103889488695,103889488695,103889488695
+4.0,SP,sector label,reference schedule,20,65082671997,65082671997,65082646149,65082646149
+4.0,SP,sector label,reference schedule,30,36706845618,36706845618,36706891446,36706891446
+4.0,SP,sector label,reference schedule,40,17636534120,17636534120,17637369351,17637369351
+4.0,SP,sector label,reference schedule,50,7574122551,7574122551,7575450391,7575450391
+4.0,SP,sector label,reference schedule,60,2900642767,2292706898,2901924541,2293497881
+4.0,SP,sector label,reference schedule,70,884162894,0,885121626,0
+4.0,SP,sector label,reference schedule,80,80755500,0,81326988,0
+4.0,SP,sector label,reference schedule,90,0,0,0,0
+4.0,SP,sector label,reference schedule,100,0,0,0,0
+4.0,SP,sector label,reference schedule,110,0,0,0,0
+4.0,SP,sector label,reference schedule,120,0,0,0,0
+4.0,SP,sector label,reference schedule,130,0,0,0,0
+4.0,SP,sector label,reference schedule,140,0,0,0,0
+4.0,SP,sector label,reference schedule,150,0,0,0,0
+4.0,SP,sector label,reference schedule,160,0,0,0,0
+4.0,SP,sector label,reference schedule,170,0,0,0,0
+4.0,SP,sector label,reference schedule,180,0,0,0,0
+4.0,SP,sector label,reference schedule,190,0,0,0,0
+4.0,SP,sector label,reference schedule,200,0,0,0,0
+4.0,SP,sector label,independent uniform labels,0,164688061761,164688061761,164688061761,164688061761
+4.0,SP,sector label,independent uniform labels,10,103889487235,103889487235,103889487235,103889487235
+4.0,SP,sector label,independent uniform labels,20,65025854027,65025854027,65025854027,65025854027
+4.0,SP,sector label,independent uniform labels,30,36171200742,36171200742,36171200742,36171200742
+4.0,SP,sector label,independent uniform labels,40,16751928287,16751928287,16751928287,16751928287
+4.0,SP,sector label,independent uniform labels,50,6712309362,6712309362,6712309362,6712309362
+4.0,SP,sector label,independent uniform labels,60,2215834823,0,2215834823,0
+4.0,SP,sector label,independent uniform labels,70,389124184,0,389124184,0
+4.0,SP,sector label,independent uniform labels,80,0,0,0,0
+4.0,SP,sector label,independent uniform labels,90,0,0,0,0
+4.0,SP,sector label,independent uniform labels,100,0,0,0,0
+4.0,SP,sector label,independent uniform labels,110,0,0,0,0
+4.0,SP,sector label,independent uniform labels,120,0,0,0,0
+4.0,SP,sector label,independent uniform labels,130,0,0,0,0
+4.0,SP,sector label,independent uniform labels,140,0,0,0,0
+4.0,SP,sector label,independent uniform labels,150,0,0,0,0
+4.0,SP,sector label,independent uniform labels,160,0,0,0,0
+4.0,SP,sector label,independent uniform labels,170,0,0,0,0
+4.0,SP,sector label,independent uniform labels,180,0,0,0,0
+4.0,SP,sector label,independent uniform labels,190,0,0,0,0
+4.0,SP,sector label,independent uniform labels,200,0,0,0,0
+4.0,SP,step-class label,reference schedule,0,164688061761,164688061761,164688061761,164688061761
+4.0,SP,step-class label,reference schedule,10,103889488695,103889488695,103889488692,103889488692
+4.0,SP,step-class label,reference schedule,20,65082679353,65082679353,65083107072,65083107072
+4.0,SP,step-class label,reference schedule,30,36706912093,36706912093,36776822132,36776822132
+4.0,SP,step-class label,reference schedule,40,17636641832,17636641832,17893092845,17893092845
+4.0,SP,step-class label,reference schedule,50,7574226496,7837433147,7934743379,7935798261
+4.0,SP,step-class label,reference schedule,60,2900724946,3765373441,3256859819,3776593504
+4.0,SP,step-class label,reference schedule,70,884222143,2235052597,1181791747,2244380000
+4.0,SP,step-class label,reference schedule,80,80796186,1327789292,306875504,1333927709
+4.0,SP,step-class label,reference schedule,90,0,786122223,0,788972254
+4.0,SP,step-class label,reference schedule,100,0,460442470,0,460447349
+4.0,SP,step-class label,reference schedule,110,0,263409877,0,261160010
+4.0,SP,step-class label,reference schedule,120,0,143600565,0,139649907
+4.0,SP,step-class label,reference schedule,130,0,70468802,0,65271150
+4.0,SP,step-class label,reference schedule,140,0,25726275,0,19628047
+4.0,SP,step-class label,reference schedule,150,0,0,0,0
+4.0,SP,step-class label,reference schedule,160,0,0,0,0
+4.0,SP,step-class label,reference schedule,170,0,0,0,0
+4.0,SP,step-class label,reference schedule,180,0,0,0,0
+4.0,SP,step-class label,reference schedule,190,0,0,0,0
+4.0,SP,step-class label,reference schedule,200,0,0,0,0
+4.0,SP,step-class label,independent uniform labels,0,164688061761,164688061761,164688061761,164688061761
+4.0,SP,step-class label,independent uniform labels,10,103889487235,103889487235,103889487232,103889487232
+4.0,SP,step-class label,independent uniform labels,20,65025854027,65025854027,65026273700,65026273700
+4.0,SP,step-class label,independent uniform labels,30,36171200742,36171200742,36240029286,36240029286
+4.0,SP,step-class label,independent uniform labels,40,16751928287,16751928287,16997858441,16997858441
+4.0,SP,step-class label,independent uniform labels,50,6712309362,6938389390,7053359855,7026197916
+4.0,SP,step-class label,independent uniform labels,60,2215834823,3133238656,2550221103,3140860982
+4.0,SP,step-class label,independent uniform labels,70,389124184,1847445561,667139182,1853356360
+4.0,SP,step-class label,independent uniform labels,80,0,1089323029,0,1092567258
+4.0,SP,step-class label,independent uniform labels,90,0,638990664,0,639534367
+4.0,SP,step-class label,independent uniform labels,100,0,369477651,0,367698199
+4.0,SP,step-class label,independent uniform labels,110,0,207114229,0,203494712
+4.0,SP,step-class label,independent uniform labels,120,0,108774157,0,103762857
+4.0,SP,step-class label,independent uniform labels,130,0,48975543,0,42938257
+4.0,SP,step-class label,independent uniform labels,140,0,12535552,0,5751333
+4.0,SP,step-class label,independent uniform labels,150,0,0,0,0
+4.0,SP,step-class label,independent uniform labels,160,0,0,0,0
+4.0,SP,step-class label,independent uniform labels,170,0,0,0,0
+4.0,SP,step-class label,independent uniform labels,180,0,0,0,0
+4.0,SP,step-class label,independent uniform labels,190,0,0,0,0
+4.0,SP,step-class label,independent uniform labels,200,0,0,0,0
+8.0,SP,sector label,reference schedule,0,164688061761,164688061761,164688061761,164688061761
+8.0,SP,sector label,reference schedule,10,103183203423,103183203423,103183179275,103183179275
+8.0,SP,sector label,reference schedule,20,44374680720,44374680720,44377663790,44377663790
+8.0,SP,sector label,reference schedule,30,11673489713,9253668918,11680710725,9258652119
+8.0,SP,sector label,reference schedule,40,717590827,0,725056010,0
+8.0,SP,sector label,reference schedule,50,0,0,0,0
+8.0,SP,sector label,reference schedule,60,0,0,0,0
+8.0,SP,sector label,reference schedule,70,0,0,0,0
+8.0,SP,sector label,reference schedule,80,0,0,0,0
+8.0,SP,sector label,reference schedule,90,0,0,0,0
+8.0,SP,sector label,reference schedule,100,0,0,0,0
+8.0,SP,sector label,reference schedule,110,0,0,0,0
+8.0,SP,sector label,reference schedule,120,0,0,0,0
+8.0,SP,sector label,reference schedule,130,0,0,0,0
+8.0,SP,sector label,reference schedule,140,0,0,0,0
+8.0,SP,sector label,reference schedule,150,0,0,0,0
+8.0,SP,sector label,reference schedule,160,0,0,0,0
+8.0,SP,sector label,reference schedule,170,0,0,0,0
+8.0,SP,sector label,reference schedule,180,0,0,0,0
+8.0,SP,sector label,reference schedule,190,0,0,0,0
+8.0,SP,sector label,reference schedule,200,0,0,0,0
+8.0,SP,sector label,independent uniform labels,0,164688061761,164688061761,164688061761,164688061761
+8.0,SP,sector label,independent uniform labels,10,103093130252,103093130252,103093130252,103093130252
+8.0,SP,sector label,independent uniform labels,20,42151581891,42151581891,42151581891,42151581891
+8.0,SP,sector label,independent uniform labels,30,8944702167,0,8944702167,0
+8.0,SP,sector label,independent uniform labels,40,0,0,0,0
+8.0,SP,sector label,independent uniform labels,50,0,0,0,0
+8.0,SP,sector label,independent uniform labels,60,0,0,0,0
+8.0,SP,sector label,independent uniform labels,70,0,0,0,0
+8.0,SP,sector label,independent uniform labels,80,0,0,0,0
+8.0,SP,sector label,independent uniform labels,90,0,0,0,0
+8.0,SP,sector label,independent uniform labels,100,0,0,0,0
+8.0,SP,sector label,independent uniform labels,110,0,0,0,0
+8.0,SP,sector label,independent uniform labels,120,0,0,0,0
+8.0,SP,sector label,independent uniform labels,130,0,0,0,0
+8.0,SP,sector label,independent uniform labels,140,0,0,0,0
+8.0,SP,sector label,independent uniform labels,150,0,0,0,0
+8.0,SP,sector label,independent uniform labels,160,0,0,0,0
+8.0,SP,sector label,independent uniform labels,170,0,0,0,0
+8.0,SP,sector label,independent uniform labels,180,0,0,0,0
+8.0,SP,sector label,independent uniform labels,190,0,0,0,0
+8.0,SP,sector label,independent uniform labels,200,0,0,0,0
+8.0,SP,step-class label,reference schedule,0,164688061761,164688061761,164688061761,164688061761
+8.0,SP,step-class label,reference schedule,10,103183215084,103183215084,103184021749,103184021749
+8.0,SP,step-class label,reference schedule,20,44374951416,44374951416,45029610721,45029610721
+8.0,SP,step-class label,reference schedule,30,11673817188,15146765888,13125546233,15204271145
+8.0,SP,step-class label,reference schedule,40,717848116,8645598004,2215391291,8714773465
+8.0,SP,step-class label,reference schedule,50,0,5046652550,0,5106105975
+8.0,SP,step-class label,reference schedule,60,0,2991617905,0,3035426636
+8.0,SP,step-class label,reference schedule,70,0,1788751368,0,1817958449
+8.0,SP,step-class label,reference schedule,80,0,1072143901,0,1089807006
+8.0,SP,step-class label,reference schedule,90,0,639865783,0,649075990
+8.0,SP,step-class label,reference schedule,100,0,376762680,0,380036818
+8.0,SP,step-class label,reference schedule,110,0,215585286,0,214792904
+8.0,SP,step-class label,reference schedule,120,0,116384338,0,112848168
+8.0,SP,step-class label,reference schedule,130,0,55133910,0,49763076
+8.0,SP,step-class label,reference schedule,140,0,17254949,0,10662901
+8.0,SP,step-class label,reference schedule,150,0,0,0,0
+8.0,SP,step-class label,reference schedule,160,0,0,0,0
+8.0,SP,step-class label,reference schedule,170,0,0,0,0
+8.0,SP,step-class label,reference schedule,180,0,0,0,0
+8.0,SP,step-class label,reference schedule,190,0,0,0,0
+8.0,SP,step-class label,reference schedule,200,0,0,0,0
+8.0,SP,step-class label,independent uniform labels,0,164688061761,164688061761,164688061761,164688061761
+8.0,SP,step-class label,independent uniform labels,10,103093130252,103093130252,103093940364,103093940364
+8.0,SP,step-class label,independent uniform labels,20,42151581891,42151581891,42780550077,42780550077
+8.0,SP,step-class label,independent uniform labels,30,8944702167,12629051492,10311530703,12673021629
+8.0,SP,step-class label,independent uniform labels,40,0,7138519717,0,7191113246
+8.0,SP,step-class label,independent uniform labels,50,0,4132439562,0,4177122092
+8.0,SP,step-class label,independent uniform labels,60,0,2431616413,0,2463893519
+8.0,SP,step-class label,independent uniform labels,70,0,1443440735,0,1464202798
+8.0,SP,step-class label,independent uniform labels,80,0,858270738,0,869946769
+8.0,SP,step-class label,independent uniform labels,90,0,507022963,0,512049283
+8.0,SP,step-class label,independent uniform labels,100,0,294121826,0,294476562
+8.0,SP,step-class label,independent uniform labels,110,0,164159435,0,161310194
+8.0,SP,step-class label,independent uniform labels,120,0,84421222,0,79405926
+8.0,SP,step-class label,independent uniform labels,130,0,35333242,0,28865356
+8.0,SP,step-class label,independent uniform labels,140,0,5070274,0,0
+8.0,SP,step-class label,independent uniform labels,150,0,0,0,0
+8.0,SP,step-class label,independent uniform labels,160,0,0,0,0
+8.0,SP,step-class label,independent uniform labels,170,0,0,0,0
+8.0,SP,step-class label,independent uniform labels,180,0,0,0,0
+8.0,SP,step-class label,independent uniform labels,190,0,0,0,0
+8.0,SP,step-class label,independent uniform labels,200,0,0,0,0
+2.0,WCP,sector label,reference schedule,0,39157834772,39157834772,39157834772,39157834772
+2.0,WCP,sector label,reference schedule,10,23250128981,23250128981,23250128981,23250128981
+2.0,WCP,sector label,reference schedule,20,14029149262,14029149262,14029149262,14029149262
+2.0,WCP,sector label,reference schedule,30,8527163167,8527163167,8527163051,8527163051
+2.0,WCP,sector label,reference schedule,40,5126421610,5126421610,5126418717,5126418717
+2.0,WCP,sector label,reference schedule,50,2877909610,2877909610,2877903088,2877903088
+2.0,WCP,sector label,reference schedule,60,1401172426,1401172426,1401181533,1401181533
+2.0,WCP,sector label,reference schedule,70,516716775,516716775,516754103,516754103
+2.0,WCP,sector label,reference schedule,80,42322432,42322432,42377770,42377770
+2.0,WCP,sector label,reference schedule,90,0,0,0,0
+2.0,WCP,sector label,reference schedule,100,0,0,0,0
+2.0,WCP,sector label,reference schedule,110,0,0,0,0
+2.0,WCP,sector label,reference schedule,120,0,0,0,0
+2.0,WCP,sector label,reference schedule,130,0,0,0,0
+2.0,WCP,sector label,reference schedule,140,0,0,0,0
+2.0,WCP,sector label,reference schedule,150,0,0,0,0
+2.0,WCP,sector label,reference schedule,160,0,0,0,0
+2.0,WCP,sector label,reference schedule,170,0,0,0,0
+2.0,WCP,sector label,reference schedule,180,0,0,0,0
+2.0,WCP,sector label,reference schedule,190,0,0,0,0
+2.0,WCP,sector label,reference schedule,200,0,0,0,0
+2.0,WCP,sector label,independent uniform labels,0,39157834772,39157834772,39157834772,39157834772
+2.0,WCP,sector label,independent uniform labels,10,23250128981,23250128981,23250128981,23250128981
+2.0,WCP,sector label,independent uniform labels,20,14029148928,14029148928,14029148928,14029148928
+2.0,WCP,sector label,independent uniform labels,30,8526682169,8526682169,8526682169,8526682169
+2.0,WCP,sector label,independent uniform labels,40,5117393379,5117393379,5117393379,5117393379
+2.0,WCP,sector label,independent uniform labels,50,2845563390,2845563390,2845563390,2845563390
+2.0,WCP,sector label,independent uniform labels,60,1347426536,1347426536,1347426536,1347426536
+2.0,WCP,sector label,independent uniform labels,70,456480022,456480022,456480022,456480022
+2.0,WCP,sector label,independent uniform labels,80,0,0,0,0
+2.0,WCP,sector label,independent uniform labels,90,0,0,0,0
+2.0,WCP,sector label,independent uniform labels,100,0,0,0,0
+2.0,WCP,sector label,independent uniform labels,110,0,0,0,0
+2.0,WCP,sector label,independent uniform labels,120,0,0,0,0
+2.0,WCP,sector label,independent uniform labels,130,0,0,0,0
+2.0,WCP,sector label,independent uniform labels,140,0,0,0,0
+2.0,WCP,sector label,independent uniform labels,150,0,0,0,0
+2.0,WCP,sector label,independent uniform labels,160,0,0,0,0
+2.0,WCP,sector label,independent uniform labels,170,0,0,0,0
+2.0,WCP,sector label,independent uniform labels,180,0,0,0,0
+2.0,WCP,sector label,independent uniform labels,190,0,0,0,0
+2.0,WCP,sector label,independent uniform labels,200,0,0,0,0
+2.0,WCP,step-class label,reference schedule,0,39157834772,39157834772,39157834772,39157834772
+2.0,WCP,step-class label,reference schedule,10,23250128981,23250128981,23250128981,23250128981
+2.0,WCP,step-class label,reference schedule,20,14029149262,14029149262,14029149262,14029149262
+2.0,WCP,step-class label,reference schedule,30,8527163230,8527163230,8527162577,8527162577
+2.0,WCP,step-class label,reference schedule,40,5126422781,5126422781,5126514583,5126514583
+2.0,WCP,step-class label,reference schedule,50,2877913690,2877913690,2879951706,2879951706
+2.0,WCP,step-class label,reference schedule,60,1401179102,1401179102,1409399339,1409399339
+2.0,WCP,step-class label,reference schedule,70,516724176,516724176,531900224,531900224
+2.0,WCP,step-class label,reference schedule,80,42329087,42329087,61163476,61163476
+2.0,WCP,step-class label,reference schedule,90,0,0,0,0
+2.0,WCP,step-class label,reference schedule,100,0,0,0,0
+2.0,WCP,step-class label,reference schedule,110,0,0,0,0
+2.0,WCP,step-class label,reference schedule,120,0,0,0,0
+2.0,WCP,step-class label,reference schedule,130,0,0,0,0
+2.0,WCP,step-class label,reference schedule,140,0,0,0,0
+2.0,WCP,step-class label,reference schedule,150,0,0,0,0
+2.0,WCP,step-class label,reference schedule,160,0,0,0,0
+2.0,WCP,step-class label,reference schedule,170,0,0,0,0
+2.0,WCP,step-class label,reference schedule,180,0,0,0,0
+2.0,WCP,step-class label,reference schedule,190,0,0,0,0
+2.0,WCP,step-class label,reference schedule,200,0,0,0,0
+2.0,WCP,step-class label,independent uniform labels,0,39157834772,39157834772,39157834772,39157834772
+2.0,WCP,step-class label,independent uniform labels,10,23250128981,23250128981,23250128981,23250128981
+2.0,WCP,step-class label,independent uniform labels,20,14029148928,14029148928,14029148927,14029148927
+2.0,WCP,step-class label,independent uniform labels,30,8526682169,8526682169,8526681410,8526681410
+2.0,WCP,step-class label,independent uniform labels,40,5117393379,5117393379,5117485468,5117485468
+2.0,WCP,step-class label,independent uniform labels,50,2845563390,2845563390,2847606676,2847606676
+2.0,WCP,step-class label,independent uniform labels,60,1347426536,1347426536,1355521415,1355521415
+2.0,WCP,step-class label,independent uniform labels,70,456480022,456480022,471187216,471187216
+2.0,WCP,step-class label,independent uniform labels,80,0,0,5836587,5836587
+2.0,WCP,step-class label,independent uniform labels,90,0,0,0,0
+2.0,WCP,step-class label,independent uniform labels,100,0,0,0,0
+2.0,WCP,step-class label,independent uniform labels,110,0,0,0,0
+2.0,WCP,step-class label,independent uniform labels,120,0,0,0,0
+2.0,WCP,step-class label,independent uniform labels,130,0,0,0,0
+2.0,WCP,step-class label,independent uniform labels,140,0,0,0,0
+2.0,WCP,step-class label,independent uniform labels,150,0,0,0,0
+2.0,WCP,step-class label,independent uniform labels,160,0,0,0,0
+2.0,WCP,step-class label,independent uniform labels,170,0,0,0,0
+2.0,WCP,step-class label,independent uniform labels,180,0,0,0,0
+2.0,WCP,step-class label,independent uniform labels,190,0,0,0,0
+2.0,WCP,step-class label,independent uniform labels,200,0,0,0,0
+8.0,WCP,sector label,reference schedule,0,39157834772,39157834772,39157834772,39157834772
+8.0,WCP,sector label,reference schedule,10,23001368963,23001368963,23001369890,23001369890
+8.0,WCP,sector label,reference schedule,20,6538987050,6538987050,6540503610,6540503610
+8.0,WCP,sector label,reference schedule,30,0,0,0,0
+8.0,WCP,sector label,reference schedule,40,0,0,0,0
+8.0,WCP,sector label,reference schedule,50,0,0,0,0
+8.0,WCP,sector label,reference schedule,60,0,0,0,0
+8.0,WCP,sector label,reference schedule,70,0,0,0,0
+8.0,WCP,sector label,reference schedule,80,0,0,0,0
+8.0,WCP,sector label,reference schedule,90,0,0,0,0
+8.0,WCP,sector label,reference schedule,100,0,0,0,0
+8.0,WCP,sector label,reference schedule,110,0,0,0,0
+8.0,WCP,sector label,reference schedule,120,0,0,0,0
+8.0,WCP,sector label,reference schedule,130,0,0,0,0
+8.0,WCP,sector label,reference schedule,140,0,0,0,0
+8.0,WCP,sector label,reference schedule,150,0,0,0,0
+8.0,WCP,sector label,reference schedule,160,0,0,0,0
+8.0,WCP,sector label,reference schedule,170,0,0,0,0
+8.0,WCP,sector label,reference schedule,180,0,0,0,0
+8.0,WCP,sector label,reference schedule,190,0,0,0,0
+8.0,WCP,sector label,reference schedule,200,0,0,0,0
+8.0,WCP,sector label,independent uniform labels,0,39157834772,39157834772,39157834772,39157834772
+8.0,WCP,sector label,independent uniform labels,10,22969665298,22969665298,22969665298,22969665298
+8.0,WCP,sector label,independent uniform labels,20,5776472554,5776472554,5776472554,5776472554
+8.0,WCP,sector label,independent uniform labels,30,0,0,0,0
+8.0,WCP,sector label,independent uniform labels,40,0,0,0,0
+8.0,WCP,sector label,independent uniform labels,50,0,0,0,0
+8.0,WCP,sector label,independent uniform labels,60,0,0,0,0
+8.0,WCP,sector label,independent uniform labels,70,0,0,0,0
+8.0,WCP,sector label,independent uniform labels,80,0,0,0,0
+8.0,WCP,sector label,independent uniform labels,90,0,0,0,0
+8.0,WCP,sector label,independent uniform labels,100,0,0,0,0
+8.0,WCP,sector label,independent uniform labels,110,0,0,0,0
+8.0,WCP,sector label,independent uniform labels,120,0,0,0,0
+8.0,WCP,sector label,independent uniform labels,130,0,0,0,0
+8.0,WCP,sector label,independent uniform labels,140,0,0,0,0
+8.0,WCP,sector label,independent uniform labels,150,0,0,0,0
+8.0,WCP,sector label,independent uniform labels,160,0,0,0,0
+8.0,WCP,sector label,independent uniform labels,170,0,0,0,0
+8.0,WCP,sector label,independent uniform labels,180,0,0,0,0
+8.0,WCP,sector label,independent uniform labels,190,0,0,0,0
+8.0,WCP,sector label,independent uniform labels,200,0,0,0,0
+8.0,WCP,step-class label,reference schedule,0,39157834772,39157834772,39157834772,39157834772
+8.0,WCP,step-class label,reference schedule,10,23001373065,23001373065,23001785399,23001785399
+8.0,WCP,step-class label,reference schedule,20,6539080177,6539080177,6821080431,6821080431
+8.0,WCP,step-class label,reference schedule,30,0,2419415707,0,2446493208
+8.0,WCP,step-class label,reference schedule,40,0,1029460446,0,1062940767
+8.0,WCP,step-class label,reference schedule,50,0,375085847,0,404851437
+8.0,WCP,step-class label,reference schedule,60,0,59304970,0,82261286
+8.0,WCP,step-class label,reference schedule,70,0,0,0,0
+8.0,WCP,step-class label,reference schedule,80,0,0,0,0
+8.0,WCP,step-class label,reference schedule,90,0,0,0,0
+8.0,WCP,step-class label,reference schedule,100,0,0,0,0
+8.0,WCP,step-class label,reference schedule,110,0,0,0,0
+8.0,WCP,step-class label,reference schedule,120,0,0,0,0
+8.0,WCP,step-class label,reference schedule,130,0,0,0,0
+8.0,WCP,step-class label,reference schedule,140,0,0,0,0
+8.0,WCP,step-class label,reference schedule,150,0,0,0,0
+8.0,WCP,step-class label,reference schedule,160,0,0,0,0
+8.0,WCP,step-class label,reference schedule,170,0,0,0,0
+8.0,WCP,step-class label,reference schedule,180,0,0,0,0
+8.0,WCP,step-class label,reference schedule,190,0,0,0,0
+8.0,WCP,step-class label,reference schedule,200,0,0,0,0
+8.0,WCP,step-class label,independent uniform labels,0,39157834772,39157834772,39157834772,39157834772
+8.0,WCP,step-class label,independent uniform labels,10,22969665298,22969665298,22970089439,22970089439
+8.0,WCP,step-class label,independent uniform labels,20,5776472554,5776472554,6047345831,6047345831
+8.0,WCP,step-class label,independent uniform labels,30,0,1931094902,0,1952228399
+8.0,WCP,step-class label,independent uniform labels,40,0,760563464,0,786607547
+8.0,WCP,step-class label,independent uniform labels,50,0,223155093,0,246233226
+8.0,WCP,step-class label,independent uniform labels,60,0,0,0,0
+8.0,WCP,step-class label,independent uniform labels,70,0,0,0,0
+8.0,WCP,step-class label,independent uniform labels,80,0,0,0,0
+8.0,WCP,step-class label,independent uniform labels,90,0,0,0,0
+8.0,WCP,step-class label,independent uniform labels,100,0,0,0,0
+8.0,WCP,step-class label,independent uniform labels,110,0,0,0,0
+8.0,WCP,step-class label,independent uniform labels,120,0,0,0,0
+8.0,WCP,step-class label,independent uniform labels,130,0,0,0,0
+8.0,WCP,step-class label,independent uniform labels,140,0,0,0,0
+8.0,WCP,step-class label,independent uniform labels,150,0,0,0,0
+8.0,WCP,step-class label,independent uniform labels,160,0,0,0,0
+8.0,WCP,step-class label,independent uniform labels,170,0,0,0,0
+8.0,WCP,step-class label,independent uniform labels,180,0,0,0,0
+8.0,WCP,step-class label,independent uniform labels,190,0,0,0,0
+8.0,WCP,step-class label,independent uniform labels,200,0,0,0,0

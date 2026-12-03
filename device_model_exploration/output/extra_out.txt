@@ -1,0 +1,16 @@
+decoy-state source (WCP), N=1e12, L=10 km: keys A / C / D and (C-A)/A, (D-A)/A
+  centered  good lab   A=23135544314  C=+0.000%  D=+0.000%
+  centered  mediocre   A=22228088724  C=+0.019%  D=+0.019%
+  centered  poor       A=20482712473  C=+0.131%  D=+0.131%
+  centered  very poor  A=13246695502  C=+1.853%  D=+1.853%
+  unwrapped good lab   A=22754105158  C=+0.010%  D=+0.010%
+  unwrapped mediocre   A=19051780139  C=+0.604%  D=+0.604%
+  unwrapped poor       A=12686590166  C=+4.195%  D=+11.792%
+  unwrapped very poor  A=0  C=A=0  D=A=0
+block-length dependence, SP, L=20 km, unwrapped, "poor" and "very poor":
+  N=1e+08 poor      A=4126961  C:+0.75%  D:-1.51%
+  N=1e+08 very poor A=253659  C:+154.41%  D:+794.62%
+  N=1e+10 poor      A=457071511  C:+1.79%  D:-0.12%
+  N=1e+10 very poor A=61343285  C:+78.38%  D:+347.08%
+  N=1e+12 poor      A=46151187476  C:+1.88%  D:+0.01%
+  N=1e+12 very poor A=6494022321  C:+75.40%  D:+329.61%

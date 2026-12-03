@@ -1,0 +1,29 @@
+drift_ps_per_km,source,label_type,label_statistics,reach_A_km,reach_B_km,reach_C_km,reach_D_km
+0.5,SP,sector label,reference schedule,173,173,173,173
+0.5,SP,sector label,independent uniform labels,173,173,173,173
+0.5,SP,step-class label,reference schedule,173,173,172,172
+0.5,SP,step-class label,independent uniform labels,173,173,172,172
+1.0,SP,sector label,reference schedule,167,167,167,167
+1.0,SP,sector label,independent uniform labels,166,166,166,166
+1.0,SP,step-class label,reference schedule,167,166,164,164
+1.0,SP,step-class label,independent uniform labels,166,165,163,163
+2.0,SP,sector label,reference schedule,138,125,138,125
+2.0,SP,sector label,independent uniform labels,133,115,133,115
+2.0,SP,step-class label,reference schedule,138,152,139,150
+2.0,SP,step-class label,independent uniform labels,133,148,133,146
+4.0,SP,sector label,reference schedule,81,68,81,68
+4.0,SP,sector label,independent uniform labels,74,57,74,57
+4.0,SP,step-class label,reference schedule,81,149,88,146
+4.0,SP,step-class label,independent uniform labels,74,145,78,142
+8.0,SP,sector label,reference schedule,41,34,41,34
+8.0,SP,sector label,independent uniform labels,37,28,37,28
+8.0,SP,step-class label,reference schedule,41,146,45,143
+8.0,SP,step-class label,independent uniform labels,37,142,39,139
+2.0,WCP,sector label,reference schedule,81,81,81,81
+2.0,WCP,sector label,independent uniform labels,79,79,79,79
+2.0,WCP,step-class label,reference schedule,81,81,82,83
+2.0,WCP,step-class label,independent uniform labels,79,79,80,80
+8.0,WCP,sector label,reference schedule,26,26,26,26
+8.0,WCP,sector label,independent uniform labels,25,25,25,25
+8.0,WCP,step-class label,reference schedule,26,63,26,64
+8.0,WCP,step-class label,independent uniform labels,25,58,25,59

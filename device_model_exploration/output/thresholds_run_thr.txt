@@ -1,0 +1,4 @@
+target (primary profile, C vs A at 20 km): +17.2%
+centered  gain error for +17.2% advantage: 28.8% (std e_m=0.060, max e_m=0.200); for +1%: 14.9%; for +0.1%: 7.8%; first sector above 8% retention limit: 16.7%
+unwrapped gain error for +17.2% advantage: 16.0% (std e_m=0.060, max e_m=0.191); for +1%: 8.2%; for +0.1%: 4.3%; first sector above 8% retention limit: 9.6%
+primary e0 min = 0.4% -> needs V >= 0.9920 (floor (1-V)/2); e_d at V=0.97 is 1.5%

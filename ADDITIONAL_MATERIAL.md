@@ -1,7 +1,7 @@
 # Additional material (added after the referee release)
 
 The files listed in `checksums.sha256` are the referee release exactly as originally
-curated and are unchanged. This note and the three folders below were added afterwards;
+curated and are unchanged. This note and the four folders below were added afterwards;
 their SHA-256 sums are in `checksums_additional.sha256`.
 
 All numerical statements concern the declared sequential reference model. Nothing here is a
@@ -57,6 +57,20 @@ hyperchaotic or PSB schedule (see `psb_schedule/` for that).
 * `dqkd_qber_vs_sync_error.py` - QBER(Delta) = [1 - V cos(Delta)]/2 with V = 0.97.
   The 11% line in the plot is a visual guide, not the threshold of the finite-key analysis.
 * `qkd_fubini_study_qber_fixed.py` - Fubini-Study / QBER illustration.
+
+## `device_model_exploration/`
+
+Exploratory scripts that run assumed sector-dependent error profiles (modulator gain error,
+nonlinearity, amplitude noise, inter-symbol residue, timing drift) through the exact key engine
+and print the resulting integer key lengths of the analyses A, B, C, D. They are **not** part of
+the certified release and none of their numbers is a manuscript result.
+
+* All magnitudes are assumed, not measured; no device, PSB trajectory or channel data are used.
+* `engine/phase8_benchmark_weighted.py` is the Phase 8 module with sector weights;
+  `check_equal_weights.py` confirms that it returns the same key lengths as the unmodified module
+  when all weights are 1/8 (20 cases). See `device_model_exploration/README.md`.
+* The outcome depends on how much the assumed error differs between labels; with the same error
+  for every sector, A = B = C = D.
 
 The earlier exploratory scripts and figures that were in this repository before the release
 are not deleted: they remain in the git history (last commit before the replacement:
